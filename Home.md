@@ -1,8 +1,8 @@
 Welcome to the RetuneLab-1- wiki!
 **Features for RetuneLab V3 (Demo Launch)**
-Live vocal processor
-Turns vocal tracks into choppable midi notes
-**         Capabilities**
+- Live vocal processor
+- Turns vocal tracks into choppable midi notes
+1- Capabilities
 - Split Notes
 - Change Pitch
 - Set Key
@@ -12,7 +12,7 @@ Turns vocal tracks into choppable midi notes
 - Bindable Hot Keys
 - Vocal Air Processor
 - Mergeable Note Processor
-**          Recent Updates**
+2- Recent Updates
 - Enhanced Workflow
 - Improved Pitch Tracker
 - More Key Binds
